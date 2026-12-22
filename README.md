@@ -70,3 +70,5 @@ For `Generator.random()`, `PCG64` XORs the two 64-bit halves of its 128-bit stat
 Undoing a candidate rotation shifts those 11 missing bits around the 64-bit ring. Whenever they avoid the narrow bit window required by the dual-lattice check (left), no extra guessing is needed:
 
 ![Overlap between discarded float bits and required state bits](assets/rotations.png)
+
+*A detailed write-up of the method will be added later (though perhaps that is no longer necessary—you can just ask your agent to walk you through the code).*
